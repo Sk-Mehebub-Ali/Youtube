@@ -1,0 +1,98 @@
+body{
+    background-color: rgb(10, 10, 10);
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items:center;   
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    margin-top: 1px;
+}
+
+#message{
+    background-color: #fff;
+    color: #c7b10f;
+    position: absolute;
+    top: 10%;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    /* display: none; */
+}
+.register{
+    background-color: #1a1a1a;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow:    
+    /* 0 0 0 2px rgb(236, 224, 224), */
+    0.3em 0.3em 1em rgb(200 0 0 / 60%);
+      
+}
+
+
+
+#add{
+    
+    background-color: rgb(206, 20, 20);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    width: 85px;
+    padding: 10px;
+    margin-left: 105px;
+    margin-bottom: 15px;
+    box-shadow: 4px 3px 3px black;
+}
+
+.inputRegister{
+    border: none;
+    width: 90%;
+    border-radius: 5px;
+    border: 1px solid black;
+    
+    margin-right: 15px;
+    padding: 10px;
+    color: rgb(15, 7, 7);
+    box-shadow: 4px 3px 3px black;
+}
+
+
+
+button{
+    
+    background-color: rgb(206, 20, 20);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 55px;
+    padding: 10px;
+    box-shadow: 4px 3px 3px black;
+    
+}
+button:hover{
+    background-color: #660909;
+}
+
+
+#add:hover{
+    background-color: rgb(99, 4, 4);
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+#avatar ,#coverImage{
+    background-color: #cac4c4;
+}
